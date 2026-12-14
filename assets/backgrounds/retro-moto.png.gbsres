@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "1f6dee48-610d-5d57-aeb4-778af6e66676",
+  "name": "Retro Moto",
+  "symbol": "bg_retro_moto",
+  "tileColors": "",
+  "filename": "retro-moto.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

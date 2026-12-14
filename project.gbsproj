@@ -1,0 +1,8 @@
+{
+  "_resourceType": "project",
+  "name": "Retro Moto",
+  "author": "Brad Wilde",
+  "notes": "Four-lane motocross. The MOTO scene runs the game in plugins/moto.",
+  "_version": "4.2.0",
+  "_release": "10"
+}

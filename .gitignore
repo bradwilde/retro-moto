@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.sav
+*.gbsave
+*.srm
+*.state
+*.rtc
+*.ram
+/.venv/
+/artifacts/
+/save-states/
+/captures/
+/build/
+design/PocketMoto.gif
+tests/riding.png

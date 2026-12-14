@@ -1,0 +1,23 @@
+{
+  "version": "4.3.0-e1",
+  "sceneTypes": [
+    {
+      "key": "MOTO",
+      "label": "Retro Moto",
+      "files": [
+        "src/states/moto.c",
+        "src/states/splash.c",
+        "src/states/riders.c",
+        "src/states/horizons.c",
+        "src/states/courses.c",
+        "src/states/audio.c",
+        "src/states/render.c",
+        "src/states/race.c",
+        "src/states/menu.c",
+        "src/states/guide.c",
+        "src/states/garage.c"
+      ],
+      "collisionTiles": []
+    }
+  ]
+}
